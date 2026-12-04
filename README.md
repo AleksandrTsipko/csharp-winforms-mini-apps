@@ -1,6 +1,6 @@
 # C# & Windows Forms — Interactive Desktop Projects
 
-[![Build](https://github.com/AleksandrTsipko/Visual-Programming/actions/workflows/build.yml/badge.svg)](https://github.com/AleksandrTsipko/Visual-Programming/actions/workflows/build.yml)
+[![Build](https://github.com/AleksandrTsipko/csharp-winforms-mini-apps/actions/workflows/build.yml/badge.svg)](https://github.com/AleksandrTsipko/csharp-winforms-mini-apps/actions/workflows/build.yml)
 ![Language](https://img.shields.io/badge/Language-C%23-239120?logo=csharp&logoColor=white)
 ![Framework](https://img.shields.io/badge/.NET%20Framework-4.7.2-512BD4?logo=dotnet&logoColor=white)
 ![UI](https://img.shields.io/badge/UI-Windows%20Forms-0078D6?logo=windows&logoColor=white)
@@ -42,7 +42,7 @@ A desktop implementation of the classic **8-Puzzle** game on a `3×3` grid.
 ## Repository Structure
 
 ```text
-Visual-Programming/
+csharp-winforms-mini-apps/
 ├── .github/workflows/
 │   └── build.yml                         # Automated CI build on Windows (MSBuild)
 ├── assets/screenshots/
@@ -72,8 +72,8 @@ Visual-Programming/
 ### Run in Visual Studio
 1. Clone the repository:
    ```powershell
-   git clone https://github.com/AleksandrTsipko/Visual-Programming.git
-   cd Visual-Programming
+   git clone https://github.com/AleksandrTsipko/csharp-winforms-mini-apps.git
+   cd csharp-winforms-mini-apps
    ```
 2. Open **`VisualProgramming.sln`** in Visual Studio 2022.
 3. In **Solution Explorer**, right-click either **`MovingCard`** or **`SlidingPuzzle`** and select **Set as Startup Project**.
