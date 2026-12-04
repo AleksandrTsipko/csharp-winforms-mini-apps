@@ -1,0 +1,9 @@
+* text=auto
+
+# Treat Windows Forms auto-generated designer code as generated in diffs
+*.Designer.cs linguist-generated=true
+*.resx linguist-generated=true
+
+# Documentation assets
+docs/*.pdf binary linguist-documentation=true
+assets/** binary
